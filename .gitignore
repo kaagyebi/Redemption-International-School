@@ -1,3 +1,4 @@
 # Exclude markdown and JSON files
 *.md
 *.json
+old-site/
